@@ -31,7 +31,7 @@ This notebook introduces the fundamental techniques for solving initial-value pr
 
 **Topic:** Numerical solution of the 1D time-dependent Schrödinger equation
 
-This notebook extends ODE methods to partial differential equations using the **method of lines**.
+This notebook extends ODE methods to partial differential equations.
 
 #### Contents
 - Spatial discretisation using finite differences
