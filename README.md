@@ -27,7 +27,7 @@ This notebook introduces the fundamental techniques for solving initial-value pr
 
 ---
 
-### 2. Lab_Part2.ipynb`
+### 2. `Lab_Part2.ipynb`
 
 **Topic:** Numerical solution of the 1D time-dependent Schrödinger equation
 
